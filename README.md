@@ -1,0 +1,2 @@
+# stableplugin-rs
+Python script
